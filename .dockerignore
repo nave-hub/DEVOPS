@@ -1,0 +1,10 @@
+# Ignore local files and folders that should not be sent to Docker daemon
+.git
+.env
+.env.*
+__pycache__
+*.py[cod]
+*.pyo
+*.log
+.vscode
+node_modules
